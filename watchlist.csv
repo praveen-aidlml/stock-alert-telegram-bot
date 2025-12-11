@@ -1,0 +1,6 @@
+ticker,direction,threshold,notes
+TCS.NS,above,4200,Delivery watch
+RELIANCE.NS,below,2400,Stop-loss
+AAPL,percent_up,3,US Stock test
+BTC-USD,above,100000,Bitcoin alert
+
